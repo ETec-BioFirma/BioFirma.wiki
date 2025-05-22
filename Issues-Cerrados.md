@@ -1,5 +1,13 @@
 # Issues Cerrados
 
+## #8: Crecion backend y prueba basica login /api/login funcionando, add usu…
+**Creado:** 2025-05-22T15:47:41+00:00
+**Cerrado:** 2025-05-22T15:47:48+00:00
+
+…ario de prueba en la tabla de administracion user admin, pass admin123
+
+---
+
 ## #7: 5 instalar dependencias
 **Creado:** 2025-05-22T14:23:58+00:00
 **Cerrado:** 2025-05-22T14:24:10+00:00
