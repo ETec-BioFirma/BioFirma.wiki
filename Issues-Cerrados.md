@@ -1,5 +1,29 @@
 # Issues Cerrados
 
+## #6: Instalar dependencias
+**Creado:** 2025-05-22T13:11:57+00:00
+**Cerrado:** 2025-05-22T13:12:09+00:00
+
+**Milestone:** Preparación
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
+## #5: Instalar dependencias
+**Creado:** 2025-05-22T12:38:40+00:00
+**Cerrado:** 2025-05-22T13:12:10+00:00
+
+**Milestone:** Preparación
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #4: Primer README
 **Creado:** 2025-05-22T12:29:18+00:00
 **Cerrado:** 2025-05-22T12:29:29+00:00
