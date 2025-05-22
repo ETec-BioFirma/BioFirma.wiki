@@ -28,6 +28,13 @@
 
 ---
 
+## Preparación
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
 ## Documentación 
 **Estado:** open
 
