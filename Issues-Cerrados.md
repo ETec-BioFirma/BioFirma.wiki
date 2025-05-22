@@ -1,5 +1,13 @@
 # Issues Cerrados
 
+## #7: 5 instalar dependencias
+**Creado:** 2025-05-22T14:23:58+00:00
+**Cerrado:** 2025-05-22T14:24:10+00:00
+
+Sin descripción
+
+---
+
 ## #6: Instalar dependencias
 **Creado:** 2025-05-22T13:11:57+00:00
 **Cerrado:** 2025-05-22T13:12:09+00:00
