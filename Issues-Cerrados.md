@@ -1,0 +1,50 @@
+# Issues Cerrados
+
+## #4: Primer README
+**Creado:** 2025-05-22T12:29:18+00:00
+**Cerrado:** 2025-05-22T12:29:29+00:00
+
+**Milestone:** Documentación 
+
+**Labels:** documentation
+
+Sin descripción
+
+---
+
+## #3: Primer intento de documentación
+**Creado:** 2025-05-22T12:00:14+00:00
+**Cerrado:** 2025-05-22T12:00:27+00:00
+
+**Milestone:** Documentación 
+
+**Labels:** documentation
+
+Sin descripción
+
+---
+
+## #2: Crear documentación automática y Wiki
+**Creado:** 2025-05-22T11:41:47+00:00
+**Cerrado:** 2025-05-22T12:00:28+00:00
+
+**Milestone:** Documentación 
+
+**Labels:** documentation
+
+Sin descripción
+
+---
+
+## #1: Crear README.md
+**Creado:** 2025-05-22T11:25:03+00:00
+**Cerrado:** 2025-05-22T12:29:30+00:00
+
+**Milestone:** Documentación 
+
+**Labels:** documentation
+
+Sin descripción
+
+---
+
