@@ -1,5 +1,29 @@
 # Issues Cerrados
 
+## #13: Backend e instalación Morgan
+**Creado:** 2025-05-26T13:34:18+00:00
+**Cerrado:** 2025-05-26T13:34:25+00:00
+
+**Milestone:** Sitio Web
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
+## #12: Instalación Morgan
+**Creado:** 2025-05-23T17:28:14+00:00
+**Cerrado:** 2025-05-26T13:34:26+00:00
+
+**Milestone:** Sitio Web
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #10: 9 crear backend
 **Creado:** 2025-05-23T13:31:46+00:00
 **Cerrado:** 2025-05-23T13:32:57+00:00
